@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+reports/
+node_modules/
+.nuxt/
+.output/
+build/
+dist/
+data/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
